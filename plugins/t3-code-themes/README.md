@@ -11,6 +11,7 @@ Install runs `bb theme set plugin:t3-code-themes:t3code-nightly`. The theme stay
 ## Install
 
 ```sh
+bb marketplace add git:github.com/mcreenan/t3-bb-plugins@main   # once
 bb plugin install t3-code-themes@t3-bb-plugins
 ```
 

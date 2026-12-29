@@ -5,6 +5,7 @@ This plugin shows interactive HTML pages inline in bb threads. It ports the page
 ## Install the plugin
 
 ```sh
+bb marketplace add git:github.com/mcreenan/t3-bb-plugins@main   # once
 bb plugin install t3-code-viz@t3-bb-plugins
 ```
 

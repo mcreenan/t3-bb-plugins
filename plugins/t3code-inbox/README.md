@@ -14,6 +14,7 @@ Child threads fold into their root card. Their work shows in the root card's sta
 ## Install
 
 ```sh
+bb marketplace add git:github.com/mcreenan/t3-bb-plugins@main   # once
 bb plugin install t3code-inbox@t3-bb-plugins
 ```
 

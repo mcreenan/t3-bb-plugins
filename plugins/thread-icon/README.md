@@ -1,4 +1,4 @@
-# Thread Icon (`thread-icon`)
+# Thread Icon
 
 Shows the icon of each thread's project at the start of its row in the bb sidebar.
 The project picker under the prompt box shows the same icons, on its button and in its menu.
@@ -6,6 +6,7 @@ The project picker under the prompt box shows the same icons, on its button and 
 ## Install
 
 ```sh
+bb marketplace add git:github.com/mcreenan/t3-bb-plugins@main   # once
 bb plugin install thread-icon@t3-bb-plugins
 ```
 

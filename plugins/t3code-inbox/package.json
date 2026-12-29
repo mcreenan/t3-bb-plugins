@@ -2,7 +2,14 @@
   "name": "bb-plugin-t3code-inbox",
   "version": "0.1.5",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
+  "keywords": [
+    "bb-plugin",
+    "inbox",
+    "sidebar",
+    "threads",
+    "t3-code"
+  ],
   "type": "module",
   "engines": {
     "bb": ">=0.50",
@@ -19,6 +26,9 @@
     "skills": [
       "skills"
     ]
+  },
+  "bbMarketplace": {
+    "category": "thread-management"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.5.0",

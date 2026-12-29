@@ -17,7 +17,8 @@
         "visualization"
       ],
       "author": {
-        "name": "Matt Creenan"
+        "name": "Matt Creenan",
+        "github": "mcreenan"
       },
       "source": {
         "git": {
@@ -39,7 +40,8 @@
         "theme"
       ],
       "author": {
-        "name": "Matt Creenan"
+        "name": "Matt Creenan",
+        "github": "mcreenan"
       },
       "source": {
         "git": {
@@ -62,7 +64,8 @@
         "threads"
       ],
       "author": {
-        "name": "Matt Creenan"
+        "name": "Matt Creenan",
+        "github": "mcreenan"
       },
       "source": {
         "git": {
@@ -85,7 +88,8 @@
         "sidebar"
       ],
       "author": {
-        "name": "Matt Creenan"
+        "name": "Matt Creenan",
+        "github": "mcreenan"
       },
       "source": {
         "git": {

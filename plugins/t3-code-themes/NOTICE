@@ -1,0 +1,5 @@
+The color palette and the Nightly and Blueprint backdrops are ported from T3 Code
+(https://github.com/pingdotgg/t3code), Copyright (c) 2026 T3 Tools Inc., MIT license.
+
+The files in components/ui, hooks and lib come from bb's plugin registry
+(https://github.com/get-bb/bb), Copyright (c) 2026 Michael Yong, MIT license.
