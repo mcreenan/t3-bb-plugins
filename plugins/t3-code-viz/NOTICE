@@ -1,0 +1,6 @@
+Browser controls and page behavior are adapted from T3 Code PR #15968,
+commit 2cfe9455e442a8fb37d60d2a7f9c84d3e21754af. Frame sizing, page styles and
+the full-screen view are adapted from T3 Code commit 6994b011.
+
+Copyright (c) 2026 T3 Tools Inc.
+The original MIT license is included in LICENSE.

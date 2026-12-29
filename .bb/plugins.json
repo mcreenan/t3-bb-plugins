@@ -1,0 +1,23 @@
+{
+  "$schema": "https://getbb.app/schemas/plugins.schema.json",
+  "schemaVersion": 1,
+  "name": "t3-bb-plugins",
+  "plugins": [
+    {
+      "name": "t3-code-viz",
+      "source": "./plugins/t3-code-viz"
+    },
+    {
+      "name": "t3-code-themes",
+      "source": "./plugins/t3-code-themes"
+    },
+    {
+      "name": "t3code-inbox",
+      "source": "./plugins/t3code-inbox"
+    },
+    {
+      "name": "thread-icon",
+      "source": "./plugins/thread-icon"
+    }
+  ]
+}

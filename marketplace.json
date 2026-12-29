@@ -1,0 +1,100 @@
+{
+  "$schema": "https://getbb.app/schemas/marketplace.schema.json",
+  "schemaVersion": 1,
+  "name": "t3-bb-plugins",
+  "displayName": "T3 bb Plugins",
+  "description": "bb plugins that bring T3 Code's look, inbox and inline HTML pages to bb.",
+  "plugins": [
+    {
+      "id": "t3-code-viz",
+      "displayName": "T3 HTML renders",
+      "description": "Show interactive HTML pages (charts, reports, mockups) inline in bb threads, with optional headless-Chrome screenshots.",
+      "icon": {
+        "url": "./icons/t3-code-viz.svg"
+      },
+      "tags": [
+        "html",
+        "visualization"
+      ],
+      "author": {
+        "name": "Matt Creenan"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/OWNER/t3-bb-plugins.git",
+          "subdir": "plugins/t3-code-viz",
+          "range": "^0.1.0",
+          "tagPrefix": "t3-code-viz/"
+        }
+      }
+    },
+    {
+      "id": "t3-code-themes",
+      "displayName": "T3 Code Themes",
+      "description": "T3 Code Themes: skins bb with T3 Code's Nightly palette and a sidebar backdrop you pick from many.",
+      "icon": {
+        "url": "./icons/t3-code-themes.svg"
+      },
+      "tags": [
+        "theme"
+      ],
+      "author": {
+        "name": "Matt Creenan"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/OWNER/t3-bb-plugins.git",
+          "subdir": "plugins/t3-code-themes",
+          "range": "^0.5.0",
+          "tagPrefix": "t3-code-themes/"
+        }
+      }
+    },
+    {
+      "id": "t3code-inbox",
+      "displayName": "T3 Code Inbox",
+      "description": "A T3 Code style sidebar list: an inbox of threads that need you, a Working shelf, and Settled (archived) threads, with thread cards you lay out yourself. A footer button switches back to bb's thread list.",
+      "icon": {
+        "url": "./icons/t3code-inbox.svg"
+      },
+      "tags": [
+        "sidebar",
+        "threads"
+      ],
+      "author": {
+        "name": "Matt Creenan"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/OWNER/t3-bb-plugins.git",
+          "subdir": "plugins/t3code-inbox",
+          "range": "^0.1.0",
+          "tagPrefix": "t3code-inbox/"
+        }
+      }
+    },
+    {
+      "id": "thread-icon",
+      "displayName": "Thread Icon",
+      "description": "Shows each thread's project icon in the sidebar: a favicon or logo found in the repo, or a custom icon, emoji, or image you pick per project.",
+      "icon": {
+        "url": "./icons/thread-icon.svg"
+      },
+      "tags": [
+        "threads",
+        "sidebar"
+      ],
+      "author": {
+        "name": "Matt Creenan"
+      },
+      "source": {
+        "git": {
+          "url": "https://github.com/OWNER/t3-bb-plugins.git",
+          "subdir": "plugins/thread-icon",
+          "range": "^0.1.0",
+          "tagPrefix": "thread-icon/"
+        }
+      }
+    }
+  ]
+}

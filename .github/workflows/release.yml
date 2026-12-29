@@ -1,0 +1,53 @@
+name: Release
+on:
+  push:
+    branches: [main]
+concurrency: release
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Release changed plugins
+        env:
+          RELEASE_CHECK_ARGS: --no-build
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for dir in plugins/*/; do
+            name=$(basename "$dir")
+            [ -f "$dir/package.json" ] || continue
+            id=$(node -p "require('./$dir/package.json').name.replace(/^bb-plugin-/, '')")
+            current=$(node -p "require('./$dir/package.json').version")
+            tag=$(git tag -l "$id/v*" --sort=-v:refname | head -1)
+            if [ -z "$tag" ]; then
+              echo "$id: no release yet, tagging $current"
+              git tag -a "$id/v$current" -m "$id $current"
+              continue
+            fi
+            last=${tag#"$id/v"}
+            if [ "$current" != "$last" ] && [ "$(printf '%s\n' "$last" "$current" | sort -V | tail -1)" = "$current" ]; then
+              echo "$id: package.json is at $current but the last tag is $last, tagging $current"
+              git tag -a "$id/v$current" -m "$id $current"
+              continue
+            fi
+            changed=$(git diff --name-only "$tag"..HEAD -- "$dir" | grep -v -E '(package-lock\.json|\.md)$' || true)
+            [ -n "$changed" ] || continue
+            IFS=. read -r maj min pat <<< "$last"
+            trailer=$(git log --format=%B "$tag"..HEAD -- "$dir" | grep -o -i -E '^release: (minor|major)' | tr 'A-Z' 'a-z' | sort -u | tail -1 || true)
+            case "$trailer" in
+              "release: major") next="$((maj + 1)).0.0" ;;
+              "release: minor") next="$maj.$((min + 1)).0" ;;
+              *) next="$maj.$min.$((pat + 1))" ;;
+            esac
+            echo "$id: $last -> $next"
+            scripts/release.sh "$name" "$next"
+          done
+          git push --atomic origin HEAD:main --follow-tags

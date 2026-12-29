@@ -1,0 +1,35 @@
+import {
+  Activity, Anchor, Aperture, Archive, Atom, Award, Banknote, Bell, Bike, Bird,
+  Blocks, Bolt, Book, BookOpen, Bot, Box, Brain, Briefcase, Brush, Bug,
+  Building, Cake, Calculator, Calendar, Camera, Car, Cat, ChartBar, ChartPie,
+  Cherry, CircuitBoard, Cloud, Code, Coffee, Cog, Compass, Cpu, CreditCard,
+  Crown, Database, Diamond, Dog, Feather, FileText, Film, Fingerprint, Fish,
+  Flag, Flame, FlaskConical, Flower, Folder, Gamepad2, Gem, Ghost, Gift,
+  GitBranch, Globe, GraduationCap, Hammer, HardDrive, Headphones, Heart,
+  Hexagon, House, Image, Infinity, Key, Landmark, Layers, Leaf, Lightbulb,
+  Link, Lock, Magnet, Mail, Map, Megaphone, MessageCircle, Mic, Monitor, Moon,
+  Mountain, Music, Network, Package, Palette, PawPrint, Pen, Plane, Plug,
+  Puzzle, Rabbit, Radio, Rocket, Scale, School, Server, Shield, ShoppingCart,
+  Smartphone, Snowflake, Sparkles, Sprout, Star, Store, Sun, Swords, Tag,
+  Target, Terminal, TestTube, Ticket, TreePine, Trophy, Truck, Umbrella, User,
+  Users, Wallet, Wand, Waves, Wifi, Wrench, Zap,
+  type LucideIcon,
+} from "lucide-react";
+import type { GlyphName } from "./icons";
+
+export const GLYPHS: Record<GlyphName, LucideIcon> = {
+  Activity, Anchor, Aperture, Archive, Atom, Award, Banknote, Bell, Bike, Bird,
+  Blocks, Bolt, Book, BookOpen, Bot, Box, Brain, Briefcase, Brush, Bug,
+  Building, Cake, Calculator, Calendar, Camera, Car, Cat, ChartBar, ChartPie,
+  Cherry, CircuitBoard, Cloud, Code, Coffee, Cog, Compass, Cpu, CreditCard,
+  Crown, Database, Diamond, Dog, Feather, FileText, Film, Fingerprint, Fish,
+  Flag, Flame, FlaskConical, Flower, Folder, Gamepad2, Gem, Ghost, Gift,
+  GitBranch, Globe, GraduationCap, Hammer, HardDrive, Headphones, Heart,
+  Hexagon, House, Image, Infinity, Key, Landmark, Layers, Leaf, Lightbulb,
+  Link, Lock, Magnet, Mail, Map, Megaphone, MessageCircle, Mic, Monitor, Moon,
+  Mountain, Music, Network, Package, Palette, PawPrint, Pen, Plane, Plug,
+  Puzzle, Rabbit, Radio, Rocket, Scale, School, Server, Shield, ShoppingCart,
+  Smartphone, Snowflake, Sparkles, Sprout, Star, Store, Sun, Swords, Tag,
+  Target, Terminal, TestTube, Ticket, TreePine, Trophy, Truck, Umbrella, User,
+  Users, Wallet, Wand, Waves, Wifi, Wrench, Zap,
+};
