@@ -21,7 +21,7 @@
       },
       "source": {
         "git": {
-          "url": "https://github.com/OWNER/t3-bb-plugins.git",
+          "url": "https://github.com/mcreenan/t3-bb-plugins.git",
           "subdir": "plugins/t3-code-viz",
           "range": "^0.1.0",
           "tagPrefix": "t3-code-viz/"
@@ -43,7 +43,7 @@
       },
       "source": {
         "git": {
-          "url": "https://github.com/OWNER/t3-bb-plugins.git",
+          "url": "https://github.com/mcreenan/t3-bb-plugins.git",
           "subdir": "plugins/t3-code-themes",
           "range": "^0.5.0",
           "tagPrefix": "t3-code-themes/"
@@ -66,7 +66,7 @@
       },
       "source": {
         "git": {
-          "url": "https://github.com/OWNER/t3-bb-plugins.git",
+          "url": "https://github.com/mcreenan/t3-bb-plugins.git",
           "subdir": "plugins/t3code-inbox",
           "range": "^0.1.0",
           "tagPrefix": "t3code-inbox/"
@@ -89,7 +89,7 @@
       },
       "source": {
         "git": {
-          "url": "https://github.com/OWNER/t3-bb-plugins.git",
+          "url": "https://github.com/mcreenan/t3-bb-plugins.git",
           "subdir": "plugins/thread-icon",
           "range": "^0.1.0",
           "tagPrefix": "thread-icon/"

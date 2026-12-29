@@ -47,7 +47,9 @@ test('closing proxy closes its live connections', async () => {
   const proxy = await startPublicProxy();
   const client = net.connect(proxy.port, '127.0.0.1');
   await once(client, 'connect');
-  const closed = once(client, 'close');
+  // macOS reports the proxy's reset as an error before 'close'; once() would reject on it.
+  client.on('error', () => {});
+  const closed = new Promise<void>(resolve => client.once('close', () => resolve()));
   await proxy.close();
   await closed;
   assert.equal(client.destroyed, true);

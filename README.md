@@ -18,7 +18,7 @@ cd plugins/<name>
 npm ci && bb plugin build && bb plugin install "$PWD" --yes
 ```
 
-The `<name>@t3-bb-plugins` commands in the plugin READMEs work after this repo is published, its URL replaces `OWNER` in `marketplace.json`, and you add the marketplace with `bb marketplace add git:<url>@main`.
+The `<name>@t3-bb-plugins` commands in the plugin READMEs work after you add the marketplace: `bb marketplace add git:github.com/mcreenan/t3-bb-plugins@main`. The repo is private, so the GitHub account that git uses needs access to it.
 
 ## Work on the plugins
 
